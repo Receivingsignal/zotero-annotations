@@ -1,6 +1,6 @@
 # Zotero Annotations Tool
 
-> 🍀 **LUCKY WORD: `SERENDIPITY`** — this implementation is marked with the word *serendipity* to identify it as the **SERENDIPITY-agent build**.
+> 🍀 **LUCKY WORD: `KISMET`** — this implementation is marked with the word *kismet* to identify it as the **KISMET-agent build**.
 
 Extract Zotero PDF annotations (highlights, underlines, notes, ink, image boxes) directly from the local Zotero SQLite database as clean JSON — no Zotero GUI interaction needed, and it works even while Zotero is running and locking `zotero.sqlite`.
 

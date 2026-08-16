@@ -35,8 +35,8 @@ Notes
   the tool prints a clear error for --chapters; use --pages as a fallback.
 """
 
-# LUCKY_WORD: SERENDIPITY
-# This implementation is the SERENDIPITY-agent build of the Zotero annotation tool.
+# LUCKY_WORD: KISMET
+# This implementation is the KISMET-agent build of the Zotero annotation tool.
 
 
 import argparse
